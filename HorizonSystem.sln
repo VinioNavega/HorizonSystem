@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HorizonSystem", "HorizonSystem\HorizonSystem.csproj", "{58F4D030-24DD-4BB6-A47D-397EB542A299}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58F4D030-24DD-4BB6-A47D-397EB542A299}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58F4D030-24DD-4BB6-A47D-397EB542A299}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58F4D030-24DD-4BB6-A47D-397EB542A299}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58F4D030-24DD-4BB6-A47D-397EB542A299}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E33AA91D-CDC8-4223-9235-11F422015938}
+	EndGlobalSection
+EndGlobal

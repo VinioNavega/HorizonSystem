@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\migrations\\20250811034257_denovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\migrations\\20250811034257_denovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Migrations\\20250811033733_Denovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HorizonSystem\\Migrations\\20250811033733_Denovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|c:\\users\\vini\\source\\repos\\horizonsystem\\horizonsystem\\models\\tipopessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58F4D030-24DD-4BB6-A47D-397EB542A299}|HorizonSystem\\HorizonSystem.csproj|solutionrelative:horizonsystem\\models\\tipopessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250811034257_Denovo.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Migrations\\20250811034257_Denovo.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Migrations\\20250811034257_Denovo.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Migrations\\20250811034257_Denovo.cs",
+              "RelativeToolTip": "HorizonSystem\\Migrations\\20250811034257_Denovo.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T03:42:57.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "HorizonSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\appsettings.json",
+              "RelativeToolTip": "HorizonSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T03:40:09.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250811033733_Denovo.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Migrations\\20250811033733_Denovo.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Migrations\\20250811033733_Denovo.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Migrations\\20250811033733_Denovo.cs",
+              "RelativeToolTip": "HorizonSystem\\Migrations\\20250811033733_Denovo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T03:37:34.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Services\\TokenService.cs",
+              "RelativeToolTip": "HorizonSystem\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:36:14.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Program.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Program.cs",
+              "RelativeToolTip": "HorizonSystem\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAB8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:35:06.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HorizonSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAIwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:28:24.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "HorizonSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:27:15.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\Usuario.cs",
+              "RelativeToolTip": "HorizonSystem\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:25:46.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\Pessoa.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Models\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\Pessoa.cs",
+              "RelativeToolTip": "HorizonSystem\\Models\\Pessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:23:33.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TipoPessoa.cs",
+              "DocumentMoniker": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\TipoPessoa.cs",
+              "RelativeDocumentMoniker": "HorizonSystem\\Models\\TipoPessoa.cs",
+              "ToolTip": "C:\\Users\\vini\\source\\repos\\HorizonSystem\\HorizonSystem\\Models\\TipoPessoa.cs",
+              "RelativeToolTip": "HorizonSystem\\Models\\TipoPessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:22:08.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
